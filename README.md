@@ -1,5 +1,3 @@
-![Python course banner](images/banner.png)
-
 # 🐍 Python: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** Python course. It starts with **your very first `print()`** and goes all the way to **metaclasses, asyncio internals, import hooks, AST and CPython internals**.
@@ -19,8 +17,8 @@ Do **one day at a time**. Every day folder has:
 1. **Install Python 3.12+** from [python.org](https://www.python.org/downloads/). On Windows, tick *"Add Python to PATH"*. Install **VS Code** with the Python extension.
 2. Get the code:
    ```bash
-   git clone https://github.com/prasanna6110/Python-Zero-to-Ultra-Advanced.git
-   cd Python-Zero-to-Ultra-Advanced
+   git clone https://github.com/prasanna6110/Python-Zero-to-Advanced.git
+   cd Python-Zero-to-Advanced
    ```
 3. Start at **[Day 001](Day-001-Introduction-to-Python/README.md)** and go in order. Each day builds on the one before it.
 4. Every day: **read** the README → **run** each example → **change** the code and break it → **solve** the practice questions.
@@ -31,8 +29,6 @@ Do **one day at a time**. Every day folder has:
 5. Stuck? Re-read the notes, add `print()` statements, and look at the **Interview Questions** and **Common Mistakes** days.
 
 ## 🎯 Phases
-
-![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
