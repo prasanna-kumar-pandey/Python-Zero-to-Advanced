@@ -1,3 +1,5 @@
+![Python course banner](images/banner.png)
+
 # 🐍 Python: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** Python course. It starts with **your very first `print()`** and goes all the way to **metaclasses, asyncio internals, import hooks, AST and CPython internals**.
@@ -29,6 +31,8 @@ Do **one day at a time**. Every day folder has:
 5. Stuck? Re-read the notes, add `print()` statements, and look at the **Interview Questions** and **Common Mistakes** days.
 
 ## 🎯 Phases
+
+![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
