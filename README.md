@@ -1,3 +1,5 @@
+![Python course cover: 128 dots in a spiral, one per day](images/cover.png)
+
 # 🐍 Python: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** Python course. It starts with **your very first `print()`** and goes all the way to **metaclasses, asyncio internals, import hooks, AST and CPython internals**.
@@ -41,7 +43,9 @@ Do **one day at a time**. Every day folder has:
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
+**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+
+More from me: [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it with your friends!
 
