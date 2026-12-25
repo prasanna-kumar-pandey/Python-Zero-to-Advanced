@@ -113,7 +113,7 @@ class APIClient:
 
 api = APIClient()
 print(api.users.list(page=2))
-print(api.repos.prasanna6110.issues())
+print(api.repos.prasanna_kumar_pandey.issues())
 ```
 
 ## Practice

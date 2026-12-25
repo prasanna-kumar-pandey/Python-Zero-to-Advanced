@@ -19,7 +19,7 @@ Do **one day at a time**. Every day folder has:
 1. **Install Python 3.12+** from [python.org](https://www.python.org/downloads/). On Windows, tick *"Add Python to PATH"*. Install **VS Code** with the Python extension.
 2. Get the code:
    ```bash
-   git clone https://github.com/prasanna6110/Python-Zero-to-Advanced.git
+   git clone https://github.com/prasanna-kumar-pandey/Python-Zero-to-Advanced.git
    cd Python-Zero-to-Advanced
    ```
 3. Start at **[Day 001](Day-001-Introduction-to-Python/README.md)** and go in order. Each day builds on the one before it.
@@ -43,9 +43,9 @@ Do **one day at a time**. Every day folder has:
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
-More from me: [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
+More from me: [Machine Learning](https://github.com/prasanna-kumar-pandey/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna-kumar-pandey/MATLAB-Zero-to-Advanced) · [SQL](https://github.com/prasanna-kumar-pandey/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna-kumar-pandey/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna-kumar-pandey/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna-kumar-pandey/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna-kumar-pandey/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna-kumar-pandey/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it with your friends!
 
@@ -209,4 +209,4 @@ _CPython internals, coroutine machinery, the import system, AST, C interop and e
 
 ---
 
-Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna6110](https://github.com/prasanna6110)
+Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey)
